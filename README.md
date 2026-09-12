@@ -1,4 +1,4 @@
-# Creator Video Comparator — RAG + Gemini
+# CreatorLens AI — RAG + Gemini
 
 Compare YouTube vs Instagram Reel metrics with a full-stack LangChain RAG pipeline powered by **Gemini**.
 
